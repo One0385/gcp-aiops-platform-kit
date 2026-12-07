@@ -1,0 +1,8 @@
+services:
+  sla-watchdog:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - COOLDOWN_SECONDS=${COOLDOWN_SECONDS:-300}
+      - ALERT_WEBHOOK_URL=${ALERT_WEBHOOK_URL:-}

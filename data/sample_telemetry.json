@@ -1,0 +1,44 @@
+[
+  {
+    "correlation_id": "evt-001",
+    "service": "radius-edge-gateway",
+    "metric": "auth_latency_ms",
+    "value": 185.0,
+    "region": "asia-southeast1"
+  },
+  {
+    "correlation_id": "evt-002",
+    "service": "radius-edge-gateway",
+    "metric": "auth_latency_ms",
+    "value": 520.0,
+    "region": "asia-southeast1"
+  },
+  {
+    "correlation_id": "evt-003",
+    "service": "cloud-sql-pool",
+    "metric": "pool_saturation_pct",
+    "value": 92.5,
+    "region": "asia-southeast1"
+  },
+  {
+    "correlation_id": "evt-004",
+    "service": "payflow-gateway",
+    "metric": "http_5xx_rate_pct",
+    "value": 3.4,
+    "region": "asia-southeast1"
+  },
+  {
+    "correlation_id": "evt-005",
+    "service": "ledger-sync-worker",
+    "metric": "dlq_depth",
+    "value": 750.0,
+    "region": "asia-southeast1"
+  },
+  {
+    "correlation_id": "evt-006",
+    "service": "payflow-gateway",
+    "metric": "http_5xx_rate_pct",
+    "value": 0.05,
+    "region": "asia-southeast1"
+  }
+]

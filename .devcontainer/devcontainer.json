@@ -1,0 +1,18 @@
+{
+  "name": "GCP AIOps Platform Kit (Python 3.12 + Terraform + uv)",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/terraform:1": {}
+  },
+  "postCreateCommand": "pip install uv && uv sync --dev --python 3.12",
+  "forwardPorts": [8080],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff",
+        "hashicorp.terraform"
+      ]
+    }
+  }
+}
